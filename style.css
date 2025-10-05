@@ -1,0 +1,86 @@
+body {
+    font-family: Helvetica, sans-serif;
+    color: white;
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    border-radius: 50px;
+    width: 30%;
+    padding: 0;
+}
+
+li {
+    text-decoration: none;
+    margin: 15px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+a:hover {
+    color: yellow;
+}
+
+.divImgB {
+    position: absolute;
+}
+
+.divInfo {
+    position: absolute;
+    padding-left: 80px;
+    padding-right: 80px;
+    z-index: 1;
+}
+
+.divImgC {
+    position: absolute;
+    transition: 1s;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.imgC {
+    object-fit: contain;
+    width: 100%;
+}
+
+.imgB {
+    object-fit: contain;
+    width: 100%;
+}
+
+main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+p {
+    width: 50%;
+}
+
+button{
+    padding: 10px 40px 10px 40px;
+    transition: 0.3s;
+    background-color: white;
+}
+
+button:hover{
+    background-color: black;
+    color: white;
+    transition: 0.3s;
+}
